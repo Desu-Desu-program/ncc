@@ -1,0 +1,157 @@
+/* ==========================================================================
+   NCC POLIJE - MASTER STYLESHEET (PROFESSIONAL UI/UX)
+   Theme: Turquoise & Ice Blue Palette
+   ========================================================================== */
+
+/* Menggunakan Font Profesional dari Google */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    /* --- COLOR PALETTE (Sesuai Gambar) --- */
+    --turquoise: #447F98;
+    --slate-blue: #629BB5;
+    --platinum: #DADEE1;
+    --glacier: #B9D8E1;
+    --ice-blue: #D6EBF3;
+    
+    /* Warna Netral / Pendukung */
+    --white: #FFFFFF;
+    --text-dark: #2D3748;
+    --text-muted: #718096;
+    --danger: #E53E3E;  /* Untuk tombol batal/hapus */
+    --success: #38A169; /* Untuk status selesai/sukses */
+}
+
+/* --- 1. GLOBAL SETTINGS --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--ice-blue); /* Background utama website */
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--platinum); }
+::-webkit-scrollbar-thumb { background: var(--slate-blue); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--turquoise); }
+
+/* --- 2. TYPOGRAPHY & TEXT COLORS --- */
+h1, h2, h3, h4, h5, h6 { font-weight: 600; color: var(--turquoise); }
+.text-turquoise { color: var(--turquoise) !important; }
+.text-slate { color: var(--slate-blue) !important; }
+.text-muted { color: var(--text-muted) !important; }
+
+/* --- 3. BUTTONS (TOMBOL PROFESIONAL) --- */
+.btn-ncc {
+    display: inline-block;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: 500;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    text-decoration: none;
+}
+
+.btn-ncc-primary {
+    background-color: var(--turquoise);
+    color: var(--white);
+    box-shadow: 0 4px 6px rgba(68, 127, 152, 0.2);
+}
+
+.btn-ncc-primary:hover {
+    background-color: var(--slate-blue);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(98, 155, 182, 0.3);
+}
+
+.btn-ncc-outline {
+    background-color: transparent;
+    color: var(--turquoise);
+    border: 2px solid var(--turquoise);
+}
+
+.btn-ncc-outline:hover {
+    background-color: var(--glacier);
+    color: var(--turquoise);
+}
+
+/* --- 4. CARDS (KARTU UNTUK ARTIKEL / DASHBOARD) --- */
+.ncc-card {
+    background: var(--white);
+    border-radius: 16px;
+    border: 1px solid var(--platinum);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    padding: 24px;
+    transition: all 0.3s ease;
+}
+
+.ncc-card:hover {
+    border-color: var(--glacier);
+    box-shadow: 0 10px 25px rgba(68, 127, 152, 0.1);
+}
+
+/* --- 5. FORM INPUT (RESERVASI & KALKULATOR) --- */
+.ncc-form-control {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: 1px solid var(--platinum);
+    background-color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.ncc-form-control:focus {
+    outline: none;
+    border-color: var(--turquoise);
+    box-shadow: 0 0 0 3px var(--glacier);
+}
+
+/* --- 6. UI CHAT ROOM (PASIEN & AHLI GIZI) --- */
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    background: var(--white);
+    border-radius: 16px;
+    height: 400px;
+    overflow-y: auto;
+    border: 1px solid var(--platinum);
+}
+
+.chat-bubble {
+    max-width: 70%;
+    padding: 12px 16px;
+    border-radius: 16px;
+    font-size: 0.95rem;
+}
+
+.chat-left { /* Chat dari lawan bicara */
+    align-self: flex-start;
+    background-color: var(--glacier);
+    color: var(--text-dark);
+    border-bottom-left-radius: 4px;
+}
+
+.chat-right { /* Chat dari kita sendiri */
+    align-self: flex-end;
+    background-color: var(--turquoise);
+    color: var(--white);
+    border-bottom-right-radius: 4px;
+}
+
+.chat-image {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-top: 8px;
+}
